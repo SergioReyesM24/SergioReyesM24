@@ -12,12 +12,12 @@ I studied physics at the University of Granada, where I used Doppler radar data 
 
 How do you keep a conversation going while a tool is still running? I split the assistant into two agents. One talks to the user while the other handles longer tasks and reports back. A financial demo shows how spoken answers can work alongside charts and transaction lists.
 
-**Python · FastAPI · WebSockets · Gemini Live · OpenAI Realtime · PostgreSQL · Redis**
+![Python](assets/python.svg) ![FastAPI](assets/fastapi.svg) ![WebSockets](assets/websockets.svg) ![Gemini Live](assets/gemini.svg) ![OpenAI Realtime](assets/openai.svg) ![PostgreSQL](assets/postgresql.svg) ![Redis](assets/redis.svg)
 
 [![Frog Agent Platform · Autonomous coding agents](assets/frog.png)](https://github.com/SergioReyesM24/Frog-Agent-Platform)
 
 What happens if the orchestrator restarts while a coding agent is changing a repository? I built Frog to explore that question, from accepting a task and preparing a workspace to running tests and opening a pull request. The [recovery experiment](https://github.com/SergioReyesM24/Frog-Agent-Platform/blob/main/docs/validation/native-tasks-kubernetes-2026-11-02.md) follows one Kubernetes Job through a restart.
 
-**Python · React · TypeScript · Docker · Kubernetes**
+![Python](assets/python.svg) ![React](assets/react.svg) ![TypeScript](assets/typescript.svg) ![Docker](assets/docker.svg) ![Kubernetes](assets/kubernetes.svg)
 
 Both are personal learning projects. The repositories include design decisions, tests, and current limitations. Documentation is in Spanish.

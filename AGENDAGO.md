@@ -1,10 +1,18 @@
 [← Back to my profile](https://github.com/SergioReyesM24)
 
-![AgendaGo · AI appointment booking · Master’s project](assets/agendago.png)
+![AgendaGo · 24/7 AI booking by phone and WhatsApp](assets/agendago.png)
 
-[Visit AgendaGo](https://agendagoweb.vercel.app/) · **My role** · Full-stack development, voice integration and cloud deployment
+[Visit AgendaGo](https://agendagoweb.vercel.app/) · **My role** · Full-stack development, phone and WhatsApp integration and cloud deployment
 
-I built AgendaGo as part of my final project for a master’s degree in generative AI engineering. I wanted people to be able to book by phone while staff continued to manage their day in a calendar.
+It’s 10 p.m. and the salon is closed. A customer sends a WhatsApp message asking for a haircut tomorrow afternoon. They can find out which times are available and book one right away. They can also call and ask the same question by voice.
+
+I built AgendaGo as part of my master’s final project in generative AI engineering. The goal was to let businesses take bookings around the clock while keeping control of their schedules.
+
+## Each business defines what’s available
+
+A restaurant might offer lunch and dinner reservations, a salon might offer cuts and colour treatments, and a dental practice might offer check-ups and cleanings. A free slot for one service may be too short for another.
+
+Businesses define their services and working hours. AgendaGo is designed to work with a custom calendar or connect to a business’s existing calendar. On both phone and WhatsApp, the assistant checks availability in real time against the requested service, staff shifts and existing bookings.
 
 ## What happens when the requested time is taken?
 
@@ -20,14 +28,15 @@ That last sentence expresses a preference. The booking still has to succeed. I d
 
 ```mermaid
 flowchart TD
-    A[Phone call via Twilio] --> B[Voice assistant]
-    B --> C[Check staff shifts and appointments]
+    A[Phone call] --> B[AI assistant]
+    W[WhatsApp message] --> B
+    B --> C[Check live availability for the service]
     C --> D{Time available?}
     D -->|No| E[Offer alternatives]
     E --> F[Caller chooses a time]
     D -->|Yes| F
     F --> G[Submit booking to the API]
-    G -->|Success| H[Confirm to caller]
+    G -->|Success| H[Confirm by phone or WhatsApp]
     G -->|Success| I[Appointment in staff calendar]
 ```
 
@@ -36,7 +45,7 @@ flowchart TD
 | Layer | Responsibility |
 | --- | --- |
 | React and TypeScript | Staff can create, edit and filter appointments by date, employee or customer. |
-| Twilio and generative AI | The voice assistant turns a spoken request into a service and a preferred time, then calls booking tools. |
+| Twilio and generative AI | The assistant turns a call or WhatsApp message into a service and a preferred time, then calls booking tools. |
 | Python, FastAPI and SQLAlchemy | The API checks availability, searches for alternatives and stores appointments. I documented the API with OpenAPI. |
 | Access and deployment | I implemented JWT authentication and role-based permissions for multiple businesses. I deployed the containerized backend on Google Cloud Run behind API Gateway and the frontend on Vercel. |
 

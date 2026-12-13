@@ -22,9 +22,9 @@ What happens if the orchestrator restarts while a coding agent is changing a rep
 
 Frog and TesseraFlow are personal learning projects with technical documentation in Spanish.
 
-[![AgendaGo · AI appointment booking · Master’s project](assets/agendago.png)](AGENDAGO.md)
+[![AgendaGo · 24/7 AI booking by phone and WhatsApp](assets/agendago.png)](AGENDAGO.md)
 
-As part of my master’s final project, I built a booking platform with a voice assistant and a web calendar. When a caller asks for a time that’s already taken, the assistant can offer alternatives based on staff shifts and existing appointments.
+I built AgendaGo as part of my master’s final project to help businesses take bookings **24/7 by phone and WhatsApp**. Each business defines its services and schedules. Whether someone wants a table for dinner, a haircut or a dental check-up, the AI assistant checks availability in real time for that specific request.
 
 ![Python](assets/python.svg) ![FastAPI](assets/fastapi.svg) ![React](assets/react.svg) ![TypeScript](assets/typescript.svg) ![Twilio](assets/twilio.svg) ![Docker](assets/docker.svg)
 
